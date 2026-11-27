@@ -1,0 +1,10 @@
+{
+  "model": "qwen",
+  "repo": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "prompt": "Find all adult butterflies and moths in this image. For each individual, give one tight box enclosing all visible wings, body, legs and antennae. Include small, cropped and overlapping individuals; use separate boxes for separate insects. Exclude other insects, caterpillars, pupae, plants, shadows and pictures or patterns that only resemble insects. Return only [[x_min,y_min,x_max,y_max],...], using integer coordinates from 0 to 1000 relative to the full image. Return [] if none.",
+  "max_side": 1536,
+  "max_new_tokens": 512,
+  "do_sample": false,
+  "dtype": "float16"
+}

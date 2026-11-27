@@ -1,0 +1,10 @@
+{
+  "model": "qwen",
+  "repo": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "prompt": "Locate every identifiable adult butterfly or moth in the image. Include small, partially occluded or cropped adults. Put a tight separate box around the visible wings, body, antennae and legs of each individual. Do not include caterpillars, pupae, shadows or other insects. Return only a JSON array of boxes, each as [x_min,y_min,x_max,y_max] with integer coordinates normalized from 0 to 1000 over the entire image. If there are no identifiable adult butterflies or moths, return [].",
+  "max_side": 1536,
+  "max_new_tokens": 512,
+  "do_sample": false,
+  "dtype": "float16"
+}

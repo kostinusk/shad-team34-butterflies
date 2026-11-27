@@ -1,0 +1,2382 @@
+{
+  "dino": {
+    "all_400": {
+      "all": {
+        "photos": 400,
+        "seconds": 341.7916375072673,
+        "errors": 0,
+        "negatives": 99,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 74,
+        "negative_fp_boxes": 77,
+        "negative_fp_rate": 0.7474747474747475,
+        "iou_0.50": {
+          "tp": 289,
+          "fp": 92,
+          "fn": 65,
+          "precision": 0.7585301837270341,
+          "recall": 0.8163841807909604,
+          "f1": 0.7863945578231293
+        },
+        "iou_0.75": {
+          "tp": 253,
+          "fp": 128,
+          "fn": 101,
+          "precision": 0.6640419947506562,
+          "recall": 0.7146892655367232,
+          "f1": 0.6884353741496598
+        }
+      },
+      "day": {
+        "photos": 130,
+        "seconds": 112.74112504068762,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 127,
+          "fp": 2,
+          "fn": 7,
+          "precision": 0.9844961240310077,
+          "recall": 0.9477611940298507,
+          "f1": 0.9657794676806084
+        },
+        "iou_0.75": {
+          "tp": 119,
+          "fp": 10,
+          "fn": 15,
+          "precision": 0.9224806201550387,
+          "recall": 0.8880597014925373,
+          "f1": 0.9049429657794676
+        }
+      },
+      "moth": {
+        "photos": 100,
+        "seconds": 84.60984996100888,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 96,
+          "fp": 3,
+          "fn": 6,
+          "precision": 0.9696969696969697,
+          "recall": 0.9411764705882353,
+          "f1": 0.9552238805970149
+        },
+        "iou_0.75": {
+          "tp": 92,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.9292929292929293,
+          "recall": 0.9019607843137255,
+          "f1": 0.9154228855721394
+        }
+      },
+      "complex": {
+        "photos": 70,
+        "seconds": 60.176107540261,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 64,
+          "fp": 11,
+          "fn": 52,
+          "precision": 0.8533333333333334,
+          "recall": 0.5517241379310345,
+          "f1": 0.6701570680628273
+        },
+        "iou_0.75": {
+          "tp": 40,
+          "fp": 35,
+          "fn": 76,
+          "precision": 0.5333333333333333,
+          "recall": 0.3448275862068966,
+          "f1": 0.418848167539267
+        }
+      },
+      "similar_insects": {
+        "photos": 60,
+        "seconds": 49.71531358268112,
+        "errors": 0,
+        "negatives": 58,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 51,
+        "negative_fp_boxes": 51,
+        "negative_fp_rate": 0.8793103448275862,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 51,
+          "fn": 0,
+          "precision": 0.03773584905660377,
+          "recall": 1.0,
+          "f1": 0.07272727272727272
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 51,
+          "fn": 0,
+          "precision": 0.03773584905660377,
+          "recall": 1.0,
+          "f1": 0.07272727272727272
+        }
+      },
+      "background": {
+        "photos": 40,
+        "seconds": 34.54924138262868,
+        "errors": 0,
+        "negatives": 40,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 22,
+        "negative_fp_boxes": 25,
+        "negative_fp_rate": 0.55,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 25,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 25,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    },
+    "reviewed_102": {
+      "all": {
+        "photos": 102,
+        "seconds": 84.14701700443402,
+        "errors": 0,
+        "negatives": 12,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 11,
+        "negative_fp_boxes": 12,
+        "negative_fp_rate": 0.9166666666666666,
+        "iou_0.50": {
+          "tp": 87,
+          "fp": 15,
+          "fn": 23,
+          "precision": 0.8529411764705882,
+          "recall": 0.7909090909090909,
+          "f1": 0.8207547169811321
+        },
+        "iou_0.75": {
+          "tp": 74,
+          "fp": 28,
+          "fn": 36,
+          "precision": 0.7254901960784313,
+          "recall": 0.6727272727272727,
+          "f1": 0.6981132075471698
+        }
+      },
+      "complex": {
+        "photos": 22,
+        "seconds": 18.390607832930982,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 23,
+          "fp": 1,
+          "fn": 14,
+          "precision": 0.9583333333333334,
+          "recall": 0.6216216216216216,
+          "f1": 0.7540983606557377
+        },
+        "iou_0.75": {
+          "tp": 13,
+          "fp": 11,
+          "fn": 24,
+          "precision": 0.5416666666666666,
+          "recall": 0.35135135135135137,
+          "f1": 0.4262295081967213
+        }
+      },
+      "day": {
+        "photos": 28,
+        "seconds": 23.172039835248142,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 26,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.9629629629629629,
+          "recall": 0.8387096774193549,
+          "f1": 0.896551724137931
+        },
+        "iou_0.75": {
+          "tp": 26,
+          "fp": 1,
+          "fn": 5,
+          "precision": 0.9629629629629629,
+          "recall": 0.8387096774193549,
+          "f1": 0.896551724137931
+        }
+      },
+      "moth": {
+        "photos": 40,
+        "seconds": 33.24156512692571,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 38,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.9743589743589743,
+          "recall": 0.9047619047619048,
+          "f1": 0.9382716049382716
+        },
+        "iou_0.75": {
+          "tp": 35,
+          "fp": 4,
+          "fn": 7,
+          "precision": 0.8974358974358975,
+          "recall": 0.8333333333333334,
+          "f1": 0.8641975308641975
+        }
+      },
+      "similar_insects": {
+        "photos": 10,
+        "seconds": 7.653566875029355,
+        "errors": 0,
+        "negatives": 10,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 9,
+        "negative_fp_boxes": 9,
+        "negative_fp_rate": 0.9,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "background": {
+        "photos": 2,
+        "seconds": 1.6892373342998326,
+        "errors": 0,
+        "negatives": 2,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 2,
+        "negative_fp_boxes": 3,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    },
+    "remaining_298": {
+      "all": {
+        "photos": 298,
+        "seconds": 257.6446205028333,
+        "errors": 0,
+        "negatives": 87,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 63,
+        "negative_fp_boxes": 65,
+        "negative_fp_rate": 0.7241379310344828,
+        "iou_0.50": {
+          "tp": 202,
+          "fp": 77,
+          "fn": 42,
+          "precision": 0.7240143369175627,
+          "recall": 0.8278688524590164,
+          "f1": 0.7724665391969407
+        },
+        "iou_0.75": {
+          "tp": 179,
+          "fp": 100,
+          "fn": 65,
+          "precision": 0.6415770609318996,
+          "recall": 0.7336065573770492,
+          "f1": 0.6845124282982792
+        }
+      },
+      "day": {
+        "photos": 102,
+        "seconds": 89.56908520543948,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 101,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.9901960784313726,
+          "recall": 0.9805825242718447,
+          "f1": 0.9853658536585366
+        },
+        "iou_0.75": {
+          "tp": 93,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9117647058823529,
+          "recall": 0.9029126213592233,
+          "f1": 0.9073170731707317
+        }
+      },
+      "moth": {
+        "photos": 60,
+        "seconds": 51.36828483408317,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 58,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "f1": 0.9666666666666667
+        },
+        "iou_0.75": {
+          "tp": 57,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.95,
+          "recall": 0.95,
+          "f1": 0.95
+        }
+      },
+      "complex": {
+        "photos": 48,
+        "seconds": 41.78549970733002,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 41,
+          "fp": 10,
+          "fn": 38,
+          "precision": 0.803921568627451,
+          "recall": 0.5189873417721519,
+          "f1": 0.6307692307692307
+        },
+        "iou_0.75": {
+          "tp": 27,
+          "fp": 24,
+          "fn": 52,
+          "precision": 0.5294117647058824,
+          "recall": 0.34177215189873417,
+          "f1": 0.4153846153846154
+        }
+      },
+      "similar_insects": {
+        "photos": 50,
+        "seconds": 42.061746707651764,
+        "errors": 0,
+        "negatives": 48,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 42,
+        "negative_fp_boxes": 42,
+        "negative_fp_rate": 0.875,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 42,
+          "fn": 0,
+          "precision": 0.045454545454545456,
+          "recall": 1.0,
+          "f1": 0.08695652173913043
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 42,
+          "fn": 0,
+          "precision": 0.045454545454545456,
+          "recall": 1.0,
+          "f1": 0.08695652173913043
+        }
+      },
+      "background": {
+        "photos": 38,
+        "seconds": 32.86000404832885,
+        "errors": 0,
+        "negatives": 38,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 20,
+        "negative_fp_boxes": 22,
+        "negative_fp_rate": 0.5263157894736842,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 22,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 22,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    }
+  },
+  "owl": {
+    "all_400": {
+      "all": {
+        "photos": 400,
+        "seconds": 303.638508990407,
+        "errors": 0,
+        "negatives": 99,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 25,
+        "negative_fp_boxes": 27,
+        "negative_fp_rate": 0.25252525252525254,
+        "iou_0.50": {
+          "tp": 275,
+          "fp": 60,
+          "fn": 79,
+          "precision": 0.8208955223880597,
+          "recall": 0.7768361581920904,
+          "f1": 0.7982583454281568
+        },
+        "iou_0.75": {
+          "tp": 190,
+          "fp": 145,
+          "fn": 164,
+          "precision": 0.5671641791044776,
+          "recall": 0.536723163841808,
+          "f1": 0.5515239477503628
+        }
+      },
+      "day": {
+        "photos": 130,
+        "seconds": 97.0294368318282,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 124,
+          "fp": 14,
+          "fn": 10,
+          "precision": 0.8985507246376812,
+          "recall": 0.9253731343283582,
+          "f1": 0.9117647058823529
+        },
+        "iou_0.75": {
+          "tp": 90,
+          "fp": 48,
+          "fn": 44,
+          "precision": 0.6521739130434783,
+          "recall": 0.6716417910447762,
+          "f1": 0.6617647058823529
+        }
+      },
+      "moth": {
+        "photos": 100,
+        "seconds": 74.15502366004512,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 84,
+          "fp": 4,
+          "fn": 18,
+          "precision": 0.9545454545454546,
+          "recall": 0.8235294117647058,
+          "f1": 0.8842105263157894
+        },
+        "iou_0.75": {
+          "tp": 65,
+          "fp": 23,
+          "fn": 37,
+          "precision": 0.7386363636363636,
+          "recall": 0.6372549019607843,
+          "f1": 0.6842105263157895
+        }
+      },
+      "complex": {
+        "photos": 70,
+        "seconds": 56.7697929572314,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 65,
+          "fp": 16,
+          "fn": 51,
+          "precision": 0.8024691358024691,
+          "recall": 0.5603448275862069,
+          "f1": 0.6598984771573604
+        },
+        "iou_0.75": {
+          "tp": 33,
+          "fp": 48,
+          "fn": 83,
+          "precision": 0.4074074074074074,
+          "recall": 0.28448275862068967,
+          "f1": 0.3350253807106599
+        }
+      },
+      "similar_insects": {
+        "photos": 60,
+        "seconds": 44.67090599844232,
+        "errors": 0,
+        "negatives": 58,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 24,
+        "negative_fp_boxes": 26,
+        "negative_fp_rate": 0.41379310344827586,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 26,
+          "fn": 0,
+          "precision": 0.07142857142857142,
+          "recall": 1.0,
+          "f1": 0.13333333333333333
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 26,
+          "fn": 0,
+          "precision": 0.07142857142857142,
+          "recall": 1.0,
+          "f1": 0.13333333333333333
+        }
+      },
+      "background": {
+        "photos": 40,
+        "seconds": 31.01334954285994,
+        "errors": 0,
+        "negatives": 40,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "reviewed_102": {
+      "all": {
+        "photos": 102,
+        "seconds": 76.41165249142796,
+        "errors": 0,
+        "negatives": 12,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 7,
+        "negative_fp_boxes": 9,
+        "negative_fp_rate": 0.5833333333333334,
+        "iou_0.50": {
+          "tp": 78,
+          "fp": 20,
+          "fn": 32,
+          "precision": 0.7959183673469388,
+          "recall": 0.7090909090909091,
+          "f1": 0.75
+        },
+        "iou_0.75": {
+          "tp": 52,
+          "fp": 46,
+          "fn": 58,
+          "precision": 0.5306122448979592,
+          "recall": 0.4727272727272727,
+          "f1": 0.5
+        }
+      },
+      "complex": {
+        "photos": 22,
+        "seconds": 17.697215497493744,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 19,
+          "fp": 6,
+          "fn": 18,
+          "precision": 0.76,
+          "recall": 0.5135135135135135,
+          "f1": 0.6129032258064516
+        },
+        "iou_0.75": {
+          "tp": 9,
+          "fp": 16,
+          "fn": 28,
+          "precision": 0.36,
+          "recall": 0.24324324324324326,
+          "f1": 0.2903225806451613
+        }
+      },
+      "day": {
+        "photos": 28,
+        "seconds": 20.59325579041615,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 25,
+          "fp": 4,
+          "fn": 6,
+          "precision": 0.8620689655172413,
+          "recall": 0.8064516129032258,
+          "f1": 0.8333333333333334
+        },
+        "iou_0.75": {
+          "tp": 20,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.6896551724137931,
+          "recall": 0.6451612903225806,
+          "f1": 0.6666666666666666
+        }
+      },
+      "moth": {
+        "photos": 40,
+        "seconds": 29.27388103911653,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 34,
+          "fp": 1,
+          "fn": 8,
+          "precision": 0.9714285714285714,
+          "recall": 0.8095238095238095,
+          "f1": 0.8831168831168831
+        },
+        "iou_0.75": {
+          "tp": 23,
+          "fp": 12,
+          "fn": 19,
+          "precision": 0.6571428571428571,
+          "recall": 0.5476190476190477,
+          "f1": 0.5974025974025974
+        }
+      },
+      "similar_insects": {
+        "photos": 10,
+        "seconds": 7.311632372904569,
+        "errors": 0,
+        "negatives": 10,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 7,
+        "negative_fp_boxes": 9,
+        "negative_fp_rate": 0.7,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "background": {
+        "photos": 2,
+        "seconds": 1.5356677914969623,
+        "errors": 0,
+        "negatives": 2,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "remaining_298": {
+      "all": {
+        "photos": 298,
+        "seconds": 227.22685649897903,
+        "errors": 0,
+        "negatives": 87,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 18,
+        "negative_fp_boxes": 18,
+        "negative_fp_rate": 0.20689655172413793,
+        "iou_0.50": {
+          "tp": 197,
+          "fp": 40,
+          "fn": 47,
+          "precision": 0.8312236286919831,
+          "recall": 0.8073770491803278,
+          "f1": 0.8191268191268192
+        },
+        "iou_0.75": {
+          "tp": 138,
+          "fp": 99,
+          "fn": 106,
+          "precision": 0.5822784810126582,
+          "recall": 0.5655737704918032,
+          "f1": 0.5738045738045738
+        }
+      },
+      "day": {
+        "photos": 102,
+        "seconds": 76.43618104141206,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 99,
+          "fp": 10,
+          "fn": 4,
+          "precision": 0.908256880733945,
+          "recall": 0.9611650485436893,
+          "f1": 0.9339622641509434
+        },
+        "iou_0.75": {
+          "tp": 70,
+          "fp": 39,
+          "fn": 33,
+          "precision": 0.6422018348623854,
+          "recall": 0.6796116504854369,
+          "f1": 0.660377358490566
+        }
+      },
+      "moth": {
+        "photos": 60,
+        "seconds": 44.881142620928586,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 50,
+          "fp": 3,
+          "fn": 10,
+          "precision": 0.9433962264150944,
+          "recall": 0.8333333333333334,
+          "f1": 0.8849557522123894
+        },
+        "iou_0.75": {
+          "tp": 42,
+          "fp": 11,
+          "fn": 18,
+          "precision": 0.7924528301886793,
+          "recall": 0.7,
+          "f1": 0.7433628318584071
+        }
+      },
+      "complex": {
+        "photos": 48,
+        "seconds": 39.07257745973766,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 46,
+          "fp": 10,
+          "fn": 33,
+          "precision": 0.8214285714285714,
+          "recall": 0.5822784810126582,
+          "f1": 0.6814814814814815
+        },
+        "iou_0.75": {
+          "tp": 24,
+          "fp": 32,
+          "fn": 55,
+          "precision": 0.42857142857142855,
+          "recall": 0.3037974683544304,
+          "f1": 0.35555555555555557
+        }
+      },
+      "similar_insects": {
+        "photos": 50,
+        "seconds": 37.35927362553775,
+        "errors": 0,
+        "negatives": 48,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 17,
+        "negative_fp_boxes": 17,
+        "negative_fp_rate": 0.3541666666666667,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.10526315789473684,
+          "recall": 1.0,
+          "f1": 0.19047619047619047
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 17,
+          "fn": 0,
+          "precision": 0.10526315789473684,
+          "recall": 1.0,
+          "f1": 0.19047619047619047
+        }
+      },
+      "background": {
+        "photos": 38,
+        "seconds": 29.47768175136298,
+        "errors": 0,
+        "negatives": 38,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    }
+  },
+  "qwen-baseline": {
+    "all_400": {
+      "all": {
+        "photos": 400,
+        "seconds": 5701.744782451075,
+        "errors": 0,
+        "negatives": 99,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 48,
+        "negative_fp_boxes": 49,
+        "negative_fp_rate": 0.48484848484848486,
+        "iou_0.50": {
+          "tp": 311,
+          "fp": 64,
+          "fn": 43,
+          "precision": 0.8293333333333334,
+          "recall": 0.8785310734463276,
+          "f1": 0.8532235939643347
+        },
+        "iou_0.75": {
+          "tp": 279,
+          "fp": 96,
+          "fn": 75,
+          "precision": 0.744,
+          "recall": 0.788135593220339,
+          "f1": 0.7654320987654321
+        }
+      },
+      "day": {
+        "photos": 130,
+        "seconds": 1880.2852487126365,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 132,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.9924812030075187,
+          "recall": 0.9850746268656716,
+          "f1": 0.9887640449438202
+        },
+        "iou_0.75": {
+          "tp": 129,
+          "fp": 4,
+          "fn": 5,
+          "precision": 0.9699248120300752,
+          "recall": 0.9626865671641791,
+          "f1": 0.9662921348314607
+        }
+      },
+      "moth": {
+        "photos": 100,
+        "seconds": 1542.3154706158675,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 98,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.98,
+          "recall": 0.9607843137254902,
+          "f1": 0.9702970297029703
+        },
+        "iou_0.75": {
+          "tp": 94,
+          "fp": 6,
+          "fn": 8,
+          "precision": 0.94,
+          "recall": 0.9215686274509803,
+          "f1": 0.9306930693069307
+        }
+      },
+      "complex": {
+        "photos": 70,
+        "seconds": 1045.0396030838601,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 79,
+          "fp": 13,
+          "fn": 37,
+          "precision": 0.8586956521739131,
+          "recall": 0.6810344827586207,
+          "f1": 0.7596153846153846
+        },
+        "iou_0.75": {
+          "tp": 54,
+          "fp": 38,
+          "fn": 62,
+          "precision": 0.5869565217391305,
+          "recall": 0.46551724137931033,
+          "f1": 0.5192307692307693
+        }
+      },
+      "similar_insects": {
+        "photos": 60,
+        "seconds": 794.6784101258963,
+        "errors": 0,
+        "negatives": 58,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 47,
+        "negative_fp_boxes": 48,
+        "negative_fp_rate": 0.8103448275862069,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 48,
+          "fn": 0,
+          "precision": 0.04,
+          "recall": 1.0,
+          "f1": 0.07692307692307693
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 48,
+          "fn": 0,
+          "precision": 0.04,
+          "recall": 1.0,
+          "f1": 0.07692307692307693
+        }
+      },
+      "background": {
+        "photos": 40,
+        "seconds": 439.42604991281405,
+        "errors": 0,
+        "negatives": 40,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "reviewed_102": {
+      "all": {
+        "photos": 102,
+        "seconds": 1531.1288871662691,
+        "errors": 0,
+        "negatives": 12,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 9,
+        "negative_fp_boxes": 9,
+        "negative_fp_rate": 0.75,
+        "iou_0.50": {
+          "tp": 96,
+          "fp": 11,
+          "fn": 14,
+          "precision": 0.897196261682243,
+          "recall": 0.8727272727272727,
+          "f1": 0.8847926267281107
+        },
+        "iou_0.75": {
+          "tp": 84,
+          "fp": 23,
+          "fn": 26,
+          "precision": 0.7850467289719626,
+          "recall": 0.7636363636363637,
+          "f1": 0.7741935483870968
+        }
+      },
+      "complex": {
+        "photos": 22,
+        "seconds": 335.2998048369773,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 27,
+          "fp": 1,
+          "fn": 10,
+          "precision": 0.9642857142857143,
+          "recall": 0.7297297297297297,
+          "f1": 0.8307692307692308
+        },
+        "iou_0.75": {
+          "tp": 17,
+          "fp": 11,
+          "fn": 20,
+          "precision": 0.6071428571428571,
+          "recall": 0.4594594594594595,
+          "f1": 0.5230769230769231
+        }
+      },
+      "day": {
+        "photos": 28,
+        "seconds": 415.1283740410581,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 29,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.9666666666666667,
+          "recall": 0.9354838709677419,
+          "f1": 0.9508196721311475
+        },
+        "iou_0.75": {
+          "tp": 29,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.9666666666666667,
+          "recall": 0.9354838709677419,
+          "f1": 0.9508196721311475
+        }
+      },
+      "moth": {
+        "photos": 40,
+        "seconds": 598.8547775368206,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.9523809523809523,
+          "f1": 0.975609756097561
+        },
+        "iou_0.75": {
+          "tp": 38,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.95,
+          "recall": 0.9047619047619048,
+          "f1": 0.926829268292683
+        }
+      },
+      "similar_insects": {
+        "photos": 10,
+        "seconds": 160.3226363346912,
+        "errors": 0,
+        "negatives": 10,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 9,
+        "negative_fp_boxes": 9,
+        "negative_fp_rate": 0.9,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "background": {
+        "photos": 2,
+        "seconds": 21.52329441672191,
+        "errors": 0,
+        "negatives": 2,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "remaining_298": {
+      "all": {
+        "photos": 298,
+        "seconds": 4170.615895284805,
+        "errors": 0,
+        "negatives": 87,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 39,
+        "negative_fp_boxes": 40,
+        "negative_fp_rate": 0.4482758620689655,
+        "iou_0.50": {
+          "tp": 215,
+          "fp": 53,
+          "fn": 29,
+          "precision": 0.8022388059701493,
+          "recall": 0.8811475409836066,
+          "f1": 0.83984375
+        },
+        "iou_0.75": {
+          "tp": 195,
+          "fp": 73,
+          "fn": 49,
+          "precision": 0.7276119402985075,
+          "recall": 0.7991803278688525,
+          "f1": 0.76171875
+        }
+      },
+      "day": {
+        "photos": 102,
+        "seconds": 1465.1568746715784,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 103,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "iou_0.75": {
+          "tp": 100,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.970873786407767,
+          "recall": 0.970873786407767,
+          "f1": 0.970873786407767
+        }
+      },
+      "moth": {
+        "photos": 60,
+        "seconds": 943.4606930790469,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 58,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "f1": 0.9666666666666667
+        },
+        "iou_0.75": {
+          "tp": 56,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333
+        }
+      },
+      "complex": {
+        "photos": 48,
+        "seconds": 709.7397982468829,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 52,
+          "fp": 12,
+          "fn": 27,
+          "precision": 0.8125,
+          "recall": 0.6582278481012658,
+          "f1": 0.7272727272727273
+        },
+        "iou_0.75": {
+          "tp": 37,
+          "fp": 27,
+          "fn": 42,
+          "precision": 0.578125,
+          "recall": 0.46835443037974683,
+          "f1": 0.5174825174825175
+        }
+      },
+      "similar_insects": {
+        "photos": 50,
+        "seconds": 634.3557737912051,
+        "errors": 0,
+        "negatives": 48,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 38,
+        "negative_fp_boxes": 39,
+        "negative_fp_rate": 0.7916666666666666,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 39,
+          "fn": 0,
+          "precision": 0.04878048780487805,
+          "recall": 1.0,
+          "f1": 0.09302325581395349
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 39,
+          "fn": 0,
+          "precision": 0.04878048780487805,
+          "recall": 1.0,
+          "f1": 0.09302325581395349
+        }
+      },
+      "background": {
+        "photos": 38,
+        "seconds": 417.90275549609214,
+        "errors": 0,
+        "negatives": 38,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    }
+  },
+  "qwen": {
+    "all_400": {
+      "all": {
+        "photos": 400,
+        "seconds": 3868.739572136663,
+        "errors": 2,
+        "negatives": 99,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 11,
+        "negative_fp_boxes": 11,
+        "negative_fp_rate": 0.1111111111111111,
+        "iou_0.50": {
+          "tp": 308,
+          "fp": 36,
+          "fn": 46,
+          "precision": 0.8953488372093024,
+          "recall": 0.8700564971751412,
+          "f1": 0.8825214899713467
+        },
+        "iou_0.75": {
+          "tp": 276,
+          "fp": 68,
+          "fn": 78,
+          "precision": 0.8023255813953488,
+          "recall": 0.7796610169491526,
+          "f1": 0.7908309455587392
+        }
+      },
+      "day": {
+        "photos": 130,
+        "seconds": 1470.521991038695,
+        "errors": 1,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 131,
+          "fp": 5,
+          "fn": 3,
+          "precision": 0.9632352941176471,
+          "recall": 0.9776119402985075,
+          "f1": 0.9703703703703703
+        },
+        "iou_0.75": {
+          "tp": 128,
+          "fp": 8,
+          "fn": 6,
+          "precision": 0.9411764705882353,
+          "recall": 0.9552238805970149,
+          "f1": 0.9481481481481482
+        }
+      },
+      "moth": {
+        "photos": 100,
+        "seconds": 765.8028621310368,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 98,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.9607843137254902,
+          "recall": 0.9607843137254902,
+          "f1": 0.9607843137254902
+        },
+        "iou_0.75": {
+          "tp": 93,
+          "fp": 9,
+          "fn": 9,
+          "precision": 0.9117647058823529,
+          "recall": 0.9117647058823529,
+          "f1": 0.9117647058823529
+        }
+      },
+      "complex": {
+        "photos": 70,
+        "seconds": 925.3210935895331,
+        "errors": 1,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 77,
+          "fp": 17,
+          "fn": 39,
+          "precision": 0.8191489361702128,
+          "recall": 0.6637931034482759,
+          "f1": 0.7333333333333333
+        },
+        "iou_0.75": {
+          "tp": 53,
+          "fp": 41,
+          "fn": 63,
+          "precision": 0.5638297872340425,
+          "recall": 0.45689655172413796,
+          "f1": 0.5047619047619047
+        }
+      },
+      "similar_insects": {
+        "photos": 60,
+        "seconds": 415.8257434158586,
+        "errors": 0,
+        "negatives": 58,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 10,
+        "negative_fp_boxes": 10,
+        "negative_fp_rate": 0.1724137931034483,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 10,
+          "fn": 0,
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1": 0.2857142857142857
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 10,
+          "fn": 0,
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1": 0.2857142857142857
+        }
+      },
+      "background": {
+        "photos": 40,
+        "seconds": 291.2678819615394,
+        "errors": 0,
+        "negatives": 40,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "reviewed_102": {
+      "all": {
+        "photos": 102,
+        "seconds": 1048.308645634912,
+        "errors": 1,
+        "negatives": 12,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 2,
+        "negative_fp_boxes": 2,
+        "negative_fp_rate": 0.16666666666666666,
+        "iou_0.50": {
+          "tp": 93,
+          "fp": 7,
+          "fn": 17,
+          "precision": 0.93,
+          "recall": 0.8454545454545455,
+          "f1": 0.8857142857142857
+        },
+        "iou_0.75": {
+          "tp": 80,
+          "fp": 20,
+          "fn": 30,
+          "precision": 0.8,
+          "recall": 0.7272727272727273,
+          "f1": 0.7619047619047619
+        }
+      },
+      "complex": {
+        "photos": 22,
+        "seconds": 272.9834607541561,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 26,
+          "fp": 2,
+          "fn": 11,
+          "precision": 0.9285714285714286,
+          "recall": 0.7027027027027027,
+          "f1": 0.8
+        },
+        "iou_0.75": {
+          "tp": 16,
+          "fp": 12,
+          "fn": 21,
+          "precision": 0.5714285714285714,
+          "recall": 0.43243243243243246,
+          "f1": 0.49230769230769234
+        }
+      },
+      "day": {
+        "photos": 28,
+        "seconds": 376.58241937868297,
+        "errors": 1,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 28,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.9333333333333333,
+          "recall": 0.9032258064516129,
+          "f1": 0.9180327868852459
+        },
+        "iou_0.75": {
+          "tp": 28,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.9333333333333333,
+          "recall": 0.9032258064516129,
+          "f1": 0.9180327868852459
+        }
+      },
+      "moth": {
+        "photos": 40,
+        "seconds": 301.1135256695561,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 39,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.975,
+          "recall": 0.9285714285714286,
+          "f1": 0.9512195121951219
+        },
+        "iou_0.75": {
+          "tp": 36,
+          "fp": 4,
+          "fn": 6,
+          "precision": 0.9,
+          "recall": 0.8571428571428571,
+          "f1": 0.8780487804878049
+        }
+      },
+      "similar_insects": {
+        "photos": 10,
+        "seconds": 80.76358866598457,
+        "errors": 0,
+        "negatives": 10,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 2,
+        "negative_fp_boxes": 2,
+        "negative_fp_rate": 0.2,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "background": {
+        "photos": 2,
+        "seconds": 16.86565116653219,
+        "errors": 0,
+        "negatives": 2,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    },
+    "remaining_298": {
+      "all": {
+        "photos": 298,
+        "seconds": 2820.430926501751,
+        "errors": 1,
+        "negatives": 87,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 9,
+        "negative_fp_boxes": 9,
+        "negative_fp_rate": 0.10344827586206896,
+        "iou_0.50": {
+          "tp": 215,
+          "fp": 29,
+          "fn": 29,
+          "precision": 0.8811475409836066,
+          "recall": 0.8811475409836066,
+          "f1": 0.8811475409836066
+        },
+        "iou_0.75": {
+          "tp": 196,
+          "fp": 48,
+          "fn": 48,
+          "precision": 0.8032786885245902,
+          "recall": 0.8032786885245902,
+          "f1": 0.8032786885245902
+        }
+      },
+      "day": {
+        "photos": 102,
+        "seconds": 1093.939571660012,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 103,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.9716981132075472,
+          "recall": 1.0,
+          "f1": 0.9856459330143541
+        },
+        "iou_0.75": {
+          "tp": 100,
+          "fp": 6,
+          "fn": 3,
+          "precision": 0.9433962264150944,
+          "recall": 0.970873786407767,
+          "f1": 0.9569377990430622
+        }
+      },
+      "moth": {
+        "photos": 60,
+        "seconds": 464.6893364614807,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 59,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.9516129032258065,
+          "recall": 0.9833333333333333,
+          "f1": 0.9672131147540983
+        },
+        "iou_0.75": {
+          "tp": 57,
+          "fp": 5,
+          "fn": 3,
+          "precision": 0.9193548387096774,
+          "recall": 0.95,
+          "f1": 0.9344262295081968
+        }
+      },
+      "complex": {
+        "photos": 48,
+        "seconds": 652.337632835377,
+        "errors": 1,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 51,
+          "fp": 15,
+          "fn": 28,
+          "precision": 0.7727272727272727,
+          "recall": 0.6455696202531646,
+          "f1": 0.7034482758620689
+        },
+        "iou_0.75": {
+          "tp": 37,
+          "fp": 29,
+          "fn": 42,
+          "precision": 0.5606060606060606,
+          "recall": 0.46835443037974683,
+          "f1": 0.5103448275862069
+        }
+      },
+      "similar_insects": {
+        "photos": 50,
+        "seconds": 335.062154749874,
+        "errors": 0,
+        "negatives": 48,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 8,
+        "negative_fp_boxes": 8,
+        "negative_fp_rate": 0.16666666666666666,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1": 0.3333333333333333
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1": 0.3333333333333333
+        }
+      },
+      "background": {
+        "photos": 38,
+        "seconds": 274.4022307950072,
+        "errors": 0,
+        "negatives": 38,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": 0.0,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      }
+    }
+  },
+  "yolo-world": {
+    "all_400": {
+      "all": {
+        "photos": 400,
+        "seconds": 29.852165282238275,
+        "errors": 0,
+        "negatives": 99,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 50,
+        "negative_fp_boxes": 57,
+        "negative_fp_rate": 0.5050505050505051,
+        "iou_0.50": {
+          "tp": 238,
+          "fp": 99,
+          "fn": 116,
+          "precision": 0.7062314540059347,
+          "recall": 0.672316384180791,
+          "f1": 0.6888567293777135
+        },
+        "iou_0.75": {
+          "tp": 153,
+          "fp": 184,
+          "fn": 201,
+          "precision": 0.4540059347181009,
+          "recall": 0.4322033898305085,
+          "f1": 0.44283646888567296
+        }
+      },
+      "day": {
+        "photos": 130,
+        "seconds": 9.729376001283526,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 111,
+          "fp": 15,
+          "fn": 23,
+          "precision": 0.8809523809523809,
+          "recall": 0.8283582089552238,
+          "f1": 0.8538461538461538
+        },
+        "iou_0.75": {
+          "tp": 71,
+          "fp": 55,
+          "fn": 63,
+          "precision": 0.5634920634920635,
+          "recall": 0.5298507462686567,
+          "f1": 0.5461538461538461
+        }
+      },
+      "moth": {
+        "photos": 100,
+        "seconds": 7.245322581380606,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 71,
+          "fp": 11,
+          "fn": 31,
+          "precision": 0.8658536585365854,
+          "recall": 0.696078431372549,
+          "f1": 0.7717391304347826
+        },
+        "iou_0.75": {
+          "tp": 55,
+          "fp": 27,
+          "fn": 47,
+          "precision": 0.6707317073170732,
+          "recall": 0.5392156862745098,
+          "f1": 0.5978260869565217
+        }
+      },
+      "complex": {
+        "photos": 70,
+        "seconds": 5.793865285813808,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 54,
+          "fp": 17,
+          "fn": 62,
+          "precision": 0.7605633802816901,
+          "recall": 0.46551724137931033,
+          "f1": 0.5775401069518716
+        },
+        "iou_0.75": {
+          "tp": 25,
+          "fp": 46,
+          "fn": 91,
+          "precision": 0.352112676056338,
+          "recall": 0.21551724137931033,
+          "f1": 0.26737967914438504
+        }
+      },
+      "similar_insects": {
+        "photos": 60,
+        "seconds": 4.224606161937118,
+        "errors": 0,
+        "negatives": 58,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 40,
+        "negative_fp_boxes": 46,
+        "negative_fp_rate": 0.6896551724137931,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 46,
+          "fn": 0,
+          "precision": 0.041666666666666664,
+          "recall": 1.0,
+          "f1": 0.08
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 46,
+          "fn": 0,
+          "precision": 0.041666666666666664,
+          "recall": 1.0,
+          "f1": 0.08
+        }
+      },
+      "background": {
+        "photos": 40,
+        "seconds": 2.8589952518232167,
+        "errors": 0,
+        "negatives": 40,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 9,
+        "negative_fp_boxes": 10,
+        "negative_fp_rate": 0.225,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    },
+    "reviewed_102": {
+      "all": {
+        "photos": 102,
+        "seconds": 7.243656625505537,
+        "errors": 0,
+        "negatives": 12,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 8,
+        "negative_fp_boxes": 10,
+        "negative_fp_rate": 0.6666666666666666,
+        "iou_0.50": {
+          "tp": 64,
+          "fp": 24,
+          "fn": 46,
+          "precision": 0.7272727272727273,
+          "recall": 0.5818181818181818,
+          "f1": 0.6464646464646465
+        },
+        "iou_0.75": {
+          "tp": 36,
+          "fp": 52,
+          "fn": 74,
+          "precision": 0.4090909090909091,
+          "recall": 0.32727272727272727,
+          "f1": 0.36363636363636365
+        }
+      },
+      "complex": {
+        "photos": 22,
+        "seconds": 1.6305644987151027,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 15,
+          "fp": 3,
+          "fn": 22,
+          "precision": 0.8333333333333334,
+          "recall": 0.40540540540540543,
+          "f1": 0.5454545454545454
+        },
+        "iou_0.75": {
+          "tp": 5,
+          "fp": 13,
+          "fn": 32,
+          "precision": 0.2777777777777778,
+          "recall": 0.13513513513513514,
+          "f1": 0.18181818181818182
+        }
+      },
+      "day": {
+        "photos": 28,
+        "seconds": 1.9310049591585994,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 22,
+          "fp": 6,
+          "fn": 9,
+          "precision": 0.7857142857142857,
+          "recall": 0.7096774193548387,
+          "f1": 0.7457627118644068
+        },
+        "iou_0.75": {
+          "tp": 12,
+          "fp": 16,
+          "fn": 19,
+          "precision": 0.42857142857142855,
+          "recall": 0.3870967741935484,
+          "f1": 0.4067796610169492
+        }
+      },
+      "moth": {
+        "photos": 40,
+        "seconds": 2.799036875832826,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 27,
+          "fp": 5,
+          "fn": 15,
+          "precision": 0.84375,
+          "recall": 0.6428571428571429,
+          "f1": 0.7297297297297297
+        },
+        "iou_0.75": {
+          "tp": 19,
+          "fp": 13,
+          "fn": 23,
+          "precision": 0.59375,
+          "recall": 0.4523809523809524,
+          "f1": 0.5135135135135135
+        }
+      },
+      "similar_insects": {
+        "photos": 10,
+        "seconds": 0.7392517500557005,
+        "errors": 0,
+        "negatives": 10,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 7,
+        "negative_fp_boxes": 9,
+        "negative_fp_rate": 0.7,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "background": {
+        "photos": 2,
+        "seconds": 0.1437985417433083,
+        "errors": 0,
+        "negatives": 2,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 0.5,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    },
+    "remaining_298": {
+      "all": {
+        "photos": 298,
+        "seconds": 22.608508656732738,
+        "errors": 0,
+        "negatives": 87,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 42,
+        "negative_fp_boxes": 47,
+        "negative_fp_rate": 0.4827586206896552,
+        "iou_0.50": {
+          "tp": 174,
+          "fp": 75,
+          "fn": 70,
+          "precision": 0.6987951807228916,
+          "recall": 0.7131147540983607,
+          "f1": 0.7058823529411765
+        },
+        "iou_0.75": {
+          "tp": 117,
+          "fp": 132,
+          "fn": 127,
+          "precision": 0.46987951807228917,
+          "recall": 0.47950819672131145,
+          "f1": 0.4746450304259635
+        }
+      },
+      "day": {
+        "photos": 102,
+        "seconds": 7.798371042124927,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 89,
+          "fp": 9,
+          "fn": 14,
+          "precision": 0.9081632653061225,
+          "recall": 0.8640776699029126,
+          "f1": 0.8855721393034826
+        },
+        "iou_0.75": {
+          "tp": 59,
+          "fp": 39,
+          "fn": 44,
+          "precision": 0.6020408163265306,
+          "recall": 0.5728155339805825,
+          "f1": 0.5870646766169154
+        }
+      },
+      "moth": {
+        "photos": 60,
+        "seconds": 4.44628570554778,
+        "errors": 0,
+        "negatives": 1,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 1,
+        "negative_fp_boxes": 1,
+        "negative_fp_rate": 1.0,
+        "iou_0.50": {
+          "tp": 44,
+          "fp": 6,
+          "fn": 16,
+          "precision": 0.88,
+          "recall": 0.7333333333333333,
+          "f1": 0.8
+        },
+        "iou_0.75": {
+          "tp": 36,
+          "fp": 14,
+          "fn": 24,
+          "precision": 0.72,
+          "recall": 0.6,
+          "f1": 0.6545454545454545
+        }
+      },
+      "complex": {
+        "photos": 48,
+        "seconds": 4.163300787098706,
+        "errors": 0,
+        "negatives": 0,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 0,
+        "negative_fp_boxes": 0,
+        "negative_fp_rate": null,
+        "iou_0.50": {
+          "tp": 39,
+          "fp": 14,
+          "fn": 40,
+          "precision": 0.7358490566037735,
+          "recall": 0.4936708860759494,
+          "f1": 0.5909090909090909
+        },
+        "iou_0.75": {
+          "tp": 20,
+          "fp": 33,
+          "fn": 59,
+          "precision": 0.37735849056603776,
+          "recall": 0.25316455696202533,
+          "f1": 0.30303030303030304
+        }
+      },
+      "similar_insects": {
+        "photos": 50,
+        "seconds": 3.485354411881417,
+        "errors": 0,
+        "negatives": 48,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 33,
+        "negative_fp_boxes": 37,
+        "negative_fp_rate": 0.6875,
+        "iou_0.50": {
+          "tp": 2,
+          "fp": 37,
+          "fn": 0,
+          "precision": 0.05128205128205128,
+          "recall": 1.0,
+          "f1": 0.0975609756097561
+        },
+        "iou_0.75": {
+          "tp": 2,
+          "fp": 37,
+          "fn": 0,
+          "precision": 0.05128205128205128,
+          "recall": 1.0,
+          "f1": 0.0975609756097561
+        }
+      },
+      "background": {
+        "photos": 38,
+        "seconds": 2.7151967100799084,
+        "errors": 0,
+        "negatives": 38,
+        "negative_errors": 0,
+        "negative_photos_with_fp": 8,
+        "negative_fp_boxes": 9,
+        "negative_fp_rate": 0.21052631578947367,
+        "iou_0.50": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "iou_0.75": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

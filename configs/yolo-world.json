@@ -1,0 +1,18 @@
+{
+  "model": "yolo",
+  "score": 0.015,
+  "nms": 0.2,
+  "candidate_score_floor": 0.001,
+  "candidate_nms": 0.95,
+  "max_det": 300,
+  "class_agnostic": true,
+  "classes": [
+    "butterfly",
+    "moth"
+  ],
+  "size": "l",
+  "imgsz": 640,
+  "weights_url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8l-worldv2.pt",
+  "weights_sha256": "276b618c2f04e6e08e32f085b3c0e8baf2dbffa46af5119b888423e859a6ee01",
+  "clip_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+}

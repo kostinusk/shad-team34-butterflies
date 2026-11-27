@@ -1,0 +1,9 @@
+{
+  "model": "dino",
+  "repo": "IDEA-Research/grounding-dino-tiny",
+  "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "score": 0.4,
+  "nms": 0.3,
+  "text_score": 0.22,
+  "query": "an adult butterfly or moth."
+}
